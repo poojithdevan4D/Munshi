@@ -1,0 +1,39 @@
+# Models (download separately, too large)
+models/
+*.gguf
+
+# Compiled binaries (rebuild from source)
+llama-server/
+*.dll
+*.exe
+
+# External tools
+poppler/
+
+# Python virtual env
+venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# Qdrant database state
+qdrant_data/
+
+# Streamlit cache
+.streamlit/secrets.toml
+
+# Demo screenshots (optional - keep if you want)
+demo_assets/
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE
+.vscode/
+.idea/
+
+# Backup files
+*_BROKEN.py
+*.bak
